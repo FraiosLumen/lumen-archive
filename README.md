@@ -35,33 +35,6 @@ Inspired by dark academia, literary archives, and the timelessness of written wo
 - React Markdown
 - Visual Studio Code
 
-## Installation and Setup
-
-### Requirements
-
-- Node.js
-- npm
-- Visual Studio Code or another code editor
-
-### Steps
-
-1. Download or clone the project repository.
-2. Open the project folder in Visual Studio Code.
-3. Open the integrated terminal.
-4. Install the required dependencies:
-
-   ```bash
-   npm install
-   ```
-
-5. Start the development server:
-
-   ```bash
-   npm run dev
-   ```
-
-6. Open the local URL provided by Vite in your browser.
-
 ## How to Use
 
 1. Explore the homepage and introductory section.
