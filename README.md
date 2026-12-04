@@ -85,6 +85,10 @@ Inspired by dark academia, literary archives, and the timelessness of written wo
 
 ## Disclaimer
 
+Lumen Archive is a personal literary portfolio. The writings, excerpts, and literary content displayed in this project are created by the author for creative and archival purposes.
+The website is provided for viewing and demonstration purposes as-is, without warranty or guarantee of uninterrupted availability or suitability for any particular purpose. Visual assets and literary works may not be reproduced, distributed, or used commercially without the author's permission.
+The contact form is a frontend demonstration and does not send or store submitted information. Visitors should not submit sensitive or confidential information.
+
 
 ## AI Disclosure
 
