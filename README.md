@@ -96,6 +96,6 @@ AI tools were used as an assistance tool during development for brainstorming, t
 
 ## Project Motto
 
-*Verba manent.*
+*Scripta manent.*
 
 Words remain.
